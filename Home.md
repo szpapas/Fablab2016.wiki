@@ -8,3 +8,6 @@ https://github.com/szpapas/Fablab2016/blob/master/TheFabAcademyHandbook-2016.pdf
 
 # Fablab 2015 Videos
 http://fabacademy.org/archives/2015/videos/index.html
+
+# github tools
+http://doc.gitlab.com/ee/pages/README.html
