@@ -2,3 +2,6 @@ Welcome to the Fablab2016 wiki!
 
 # Fablab 2016 Students Instructions xls file:
 https://github.com/szpapas/Fablab2016/blob/master/Fab2016_Students_Instruction.xlsx
+
+# Fablab 2016 Handbook
+https://github.com/szpapas/Fablab2016/blob/master/TheFabAcademyHandbook-2016.pdf
