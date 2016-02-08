@@ -14,3 +14,6 @@ http://fabacademy.org/archives/2015/videos/index.html
 
 # github tools
 http://doc.gitlab.com/ee/pages/README.html
+
+# Baidu books
+http://pan.baidu.com/share/home?uk=2214641459&view=share#category/type=0
